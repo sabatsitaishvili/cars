@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",()=>{const form=document.getElementById("contact-form");if(!form)return;form.addEventListener("submit",e=>{e.preventDefault();if(!form.reportValidity())return;document.getElementById("contact-message").textContent="Thanks! Your demo message passed validation. No email was sent.";form.reset();});});
